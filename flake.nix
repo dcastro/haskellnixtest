@@ -64,6 +64,8 @@
 
           docker-native = pkgs.dockerTools.buildImage {
             name = "haskellnixtest-docker";
+            tag = "latest";
+            copyToRoot = [ ./resources ];
             config = { Cmd = [ "${native}/bin/haskellnixtest-exe" ]; };
           };
 

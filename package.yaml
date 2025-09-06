@@ -35,8 +35,7 @@ ghc-options:
 
 library:
   source-dirs: src
-  dependencies:
-    - directory
+  dependencies: []
 
 executables:
   haskellnixtest-exe:
@@ -48,17 +47,4 @@ executables:
     - -with-rtsopts=-N
     dependencies:
     - haskellnixtest
-    - th-orphans
-    - warp
-    - jose
-
-tests:
-  haskellnixtest-test:
-    main:                Spec.hs
-    source-dirs:         test
-    ghc-options:
-    - -threaded
-    - -rtsopts
-    - -with-rtsopts=-N
-    dependencies:
-    - haskellnixtest
+    - text-icu
